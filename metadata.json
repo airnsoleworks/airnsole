@@ -1,0 +1,8 @@
+{
+  "name": "StartXcel",
+  "description": "A modern, tech-forward social connection app for creators, founders, and deep thinkers to share ideas and collaborate without the noise.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
